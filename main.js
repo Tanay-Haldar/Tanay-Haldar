@@ -9,112 +9,295 @@ import {
 } from './lib/ux-physics.js';
 
 const PROJECTS = [
+  // ===== QUANTAM CORE GOOGLE PLAY CATALOG (7) =====
   {
     id: 'carrom-king',
     title: 'Carrom King Classic',
-    subtitle: 'Mobile Game · Quantam Core',
+    subtitle: 'Google Play · Production',
     category: 'games',
     year: 2026,
+    identifier: 'com.quantamcore.carromking',
     image: 'Asset/carrom_king_logo.png',
-    summary: 'Flagship 3D Carrom board adaptation shipped on Google Play with deterministic striker physics and competitive match loops.',
-    architecture: 'Engineered Unity C# turn-state machine, striker impulse damping, Google Play Billing, and AdMob mediation hooks.',
-    outcome: 'Live on Google Play Store (June 2026); studio flagship release.',
-    stack: ['Unity', 'C#', 'Game Physics', 'AdMob', 'Android']
+    summary: 'Flagship 3D Carrom board title published by Quantam Core with deterministic striker physics and competitive match loops.',
+    architecture: 'Package com.quantamcore.carromking · Updated Dec 6, 2026. Unity C# turn-state machine, striker impulse damping, Google Play Console compliance, and AdMob monetization.',
+    outcome: '129 device acquisitions and 108 monthly active devices (28d window) on Google Play.',
+    stack: ['Unity', 'C#', 'Google Play', 'AdMob']
   },
   {
-    id: 'fruit-strike',
-    title: 'Fruit Strike',
-    subtitle: 'Action Game · Quantam Core',
+    id: 'bubble-shooter-classic',
+    title: 'Bubble Shooter Classic',
+    subtitle: 'Google Play · Production',
     category: 'games',
     year: 2026,
-    image: 'Asset/Fruit_Strike_logo.png',
-    summary: 'High-tempo arcade slicing game tuned for low-latency touch sampling and frame-consistent particle bursts.',
-    architecture: 'Built object-pooled fruit spawners, swipe velocity collision ribbons, and memory-capped VFX emitters for entry Android hardware.',
-    outcome: 'Shipped smoothly at 60 FPS across mid-tier Android devices.',
-    stack: ['Unity', 'C#', 'Touch Input', 'Particle VFX']
+    identifier: 'com.quantamcore.bubbleshooter.classic',
+    svgType: 'gamepad',
+    summary: 'Classic arcade color-matching shooter tuned for crisp ricochet trajectories and rapid level progression.',
+    architecture: 'Package com.quantamcore.bubbleshooter.classic · Updated Nov 14, 2026. Lightweight grid cluster solver and object-pooled pop effects for smooth low-RAM Android play.',
+    outcome: '16 device acquisitions (+700% growth) and 10 monthly active devices (+67%).',
+    stack: ['Unity', 'C#', 'Arcade Physics', 'Android']
   },
   {
-    id: 'shadow-strike',
-    title: 'Shadow Strike',
-    subtitle: 'Combat & Stealth · Quantam Core',
+    id: 'sweet-kingdom-classic',
+    title: 'Sweet Kingdom Classic',
+    subtitle: 'Google Play · Production',
     category: 'games',
-    year: 2025,
-    image: 'Asset/Shadow_strike_logo.png',
-    summary: 'Dark-atmosphere ninja combat title combining stealth sightlines, combo chaining, and baked mobile lighting.',
-    architecture: 'Implemented enemy patrol state trees, baked lightmap LODs, and responsive hit-stop combat timing in C#.',
-    outcome: 'Shipped combat prototype and Google Play release package.',
-    stack: ['Unity', 'C#', 'Stealth AI', 'Mobile Lighting']
+    year: 2026,
+    identifier: 'com.quantamcore.sweetkingdomclassic',
+    svgType: 'gamepad',
+    summary: 'Casual match-3 puzzle adventure crafted for steady session retention and tactile cascade combos.',
+    architecture: 'Package com.quantamcore.sweetkingdomclassic · Updated Nov 7, 2026. Rule-driven board match resolution, booster state hooks, and Google Play release pipeline.',
+    outcome: '9 device acquisitions (+29%) in live Google Play production.',
+    stack: ['Unity', 'C#', 'Match-3', 'Google Play']
   },
   {
-    id: 'tycoon-empire',
-    title: 'Tycoon Empire',
-    subtitle: 'Strategy Simulation · Quantam Core',
+    id: 'car-parking-manager',
+    title: 'Car Parking Manager',
+    subtitle: 'Google Play · Production',
     category: 'games',
-    year: 2025,
-    image: 'Asset/Tycoon_Empire_logo.png',
-    summary: 'Enterprise simulation game where players balance production pipelines, operating cash flow, and global expansion.',
-    architecture: 'Designed tick-based economic formulas, offline earnings serialization, and scalable upgrade trees.',
-    outcome: 'Shipped simulation title powered by modular economy config.',
-    stack: ['Unity', 'C#', 'Economic Sim', 'Save Systems']
+    year: 2026,
+    identifier: 'com.quantamcore.carparkingmanager',
+    svgType: 'gamepad',
+    summary: 'Precision 3D vehicle maneuvering and parking simulation with tight camera framing and progressive bay challenges.',
+    architecture: 'Package com.quantamcore.carparkingmanager · Updated Aug 11, 2026. Steering wheel physics tuning, collision bounds checking, and mobile touch controls.',
+    outcome: '7 acquisitions and 8 monthly active devices (+60%) on Google Play.',
+    stack: ['Unity', 'C#', '3D Simulation', 'Android']
   },
   {
-    id: 'editing-master-pro',
-    title: 'Editing Master Pro',
-    subtitle: 'Video Utility · Quantam Core',
-    category: 'apps',
-    year: 2025,
-    image: 'Asset/Editing_Master_pro_logo.png',
-    summary: 'Android mobile video and image editor featuring timeline scrubbing, color presets, chroma key, and hardware encoding.',
-    architecture: 'Built Android Studio MediaCodec rendering pipeline with non-blocking preview scrubbing and export progress feedback.',
-    outcome: 'Delivered hardware-accelerated mobile export pipeline.',
-    stack: ['Android Studio', 'Kotlin', 'MediaCodec', 'UI/UX']
+    id: 'tap-away-arrows',
+    title: 'Tap Away Arrows',
+    subtitle: 'Google Play · Production',
+    category: 'games',
+    year: 2026,
+    identifier: 'com.quantamcore.tapawayarrows',
+    svgType: 'gamepad',
+    summary: 'Minimalist spatial logic puzzle where players clear interlocked directional blocks in the right sequence.',
+    architecture: 'Package com.quantamcore.tapawayarrows · Updated Nov 3, 2026. Raycast lane-clearance validation and fast level serialization for rapid level packs.',
+    outcome: '3 acquisitions (+200% growth) in live Google Play production.',
+    stack: ['Unity', 'C#', 'Puzzle Logic', 'Google Play']
   },
   {
-    id: 'nexus-boost',
-    title: 'Nexus Boost',
-    subtitle: 'System Utility · Quantam Core',
-    category: 'apps',
+    id: 'colour-water-3d-puzzle',
+    title: 'Colour Water 3D Puzzle',
+    subtitle: 'Google Play · Production',
+    category: 'games',
+    year: 2026,
+    identifier: 'com.quantamcorestudio.colorwaterclassic',
+    svgType: 'gamepad',
+    summary: 'Sorting logic puzzle featuring layered liquid shaders and escalating multi-vial stages.',
+    architecture: 'Package com.quantamcorestudio.colorwaterclassic · Updated Nov 20, 2026. Stack-based pour validation, undo history state, and mobile shader optimization.',
+    outcome: 'Live in Google Play production under Quantam Core Gaming Studio.',
+    stack: ['Unity', 'C#', 'Shaders', 'Android']
+  },
+  {
+    id: 'ludo-game-classic',
+    title: 'Ludo Game Classic',
+    subtitle: 'Google Play · Closed Testing',
+    category: 'games',
+    year: 2026,
+    identifier: 'ludo.game.classic.quantamcore.com',
+    svgType: 'gamepad',
+    summary: 'Multiplayer-ready traditional Ludo board adaptation undergoing Google Play closed testing prior to broad rollout.',
+    architecture: 'Package ludo.game.classic.quantamcore.com · Updated Nov 22, 2026. Token pathing rules, dice RNG balancing, and closed-track telemetry validation.',
+    outcome: '17 acquisitions and 10 monthly active devices during closed testing.',
+    stack: ['Unity', 'C#', 'Board AI', 'Closed Testing']
+  },
+
+  // ===== AMAZON KDP BOOKS & INTERNET ARCHIVE RESEARCH (6) =====
+  {
+    id: 'winterborne-volume-one',
+    title: 'Winterborne: Volume One',
+    subtitle: 'Amazon KDP · Kindle Select',
+    category: 'publications',
+    year: 2026,
+    identifier: 'B0HW1QPCG3',
+    svgType: 'book',
+    summary: 'Published Kindle eBook authored by Tanay Haldar, live on Amazon under KDP Select enrollment.',
+    architecture: 'Submitted December 14, 2026 · ASIN B0HW1QPCG3 · Format: Kindle eBook (Live, enrolled in KDP Select).',
+    outcome: 'Live on Amazon Kindle Store at $4.99 USD.',
+    stack: ['Amazon KDP', 'Kindle Select', '$4.99 USD', 'B0HW1QPCG3']
+  },
+  {
+    id: 'fretwork-kolkata-novella',
+    title: 'F R E T W O R K: A Kolkata Novella',
+    subtitle: 'Amazon KDP · Kindle & Paperback',
+    category: 'publications',
+    year: 2026,
+    identifier: 'B0HN4S2ZR4',
+    svgType: 'book',
+    summary: 'Literary novella set in Kolkata, originally archived in 2024 as Purbita | At The Past and published across Kindle and Print.',
+    architecture: 'Submitted October 15, 2026 · Kindle ASIN B0HN4S2ZR4 ($2.99 USD, KDP Select) · Paperback ASIN B0HN612BGL ($6.99 USD).',
+    outcome: 'Live across both digital Kindle Select and paperback formats on Amazon KDP.',
+    stack: ['Amazon KDP', 'Paperback', '$2.99 / $6.99', 'B0HN4S2ZR4']
+  },
+  {
+    id: 'smoke-signals-manuscript',
+    title: 'Smoke Signals (Menstrual Biomarkers)',
+    subtitle: 'Internet Archive · Research Manuscript',
+    category: 'publications',
+    year: 2026,
+    identifier: 'CXCL12 CYP1A1 FGF2 HMOX1 HOXA10 NRF2',
+    svgType: 'research',
+    summary: 'Investigating whether a cigarette habit can be read non-invasively from a woman’s menstrual blood biomarker profile.',
+    architecture: 'Archived August 21–22, 2026 in Internet Archive Community Texts. Evaluates transcriptional/oxidative response targets: CXCL12, CYP1A1, FGF2, HMOX1, HOXA10, and NRF2.',
+    outcome: 'Publicly archived open manuscript available for independent review.',
+    stack: ['Biomarkers', 'CYP1A1', 'NRF2', 'Internet Archive']
+  },
+  {
+    id: 'smoke-signals-protocol',
+    title: 'Smoke Signals — Study Protocol',
+    subtitle: 'Internet Archive · Cross-Sectional Protocol',
+    category: 'publications',
+    year: 2026,
+    identifier: 'Cross-Sectional Study Protocol',
+    svgType: 'research',
+    summary: 'Proposed cross-sectional study protocol detailing sampling criteria and biomarker assay design for Smoke Signals.',
+    architecture: 'Archived August 16, 2026 on Internet Archive. Formalizes cohort stratification, exposure controls, and target panel methodology.',
+    outcome: 'Publicly archived research protocol supporting reproducible study planning.',
+    stack: ['Study Protocol', 'Epidemiology', 'Internet Archive']
+  },
+  {
+    id: 'indian-youth-hacking-iq',
+    title: 'Indian Youth Hacking, IQ Research',
+    subtitle: 'Internet Archive · Research Paper',
+    category: 'publications',
+    year: 2025,
+    identifier: 'June 17, 2025',
+    svgType: 'research',
+    summary: 'Exploratory research examining cybersecurity curiosity, technical problem-solving, and analytical aptitude among Indian youth.',
+    architecture: 'Archived June 17, 2025 on Internet Archive under Tanay Haldar’s independent research catalog.',
+    outcome: 'Published and preserved on Internet Archive.',
+    stack: ['Cybersecurity', 'Youth Research', 'Internet Archive']
+  },
+  {
+    id: 'purbita-at-the-past',
+    title: 'Purbita | At The Past (2024 Edition)',
+    subtitle: 'Internet Archive · Early Edition',
+    category: 'publications',
     year: 2024,
-    image: 'Asset/Nexus_boost_logo.png',
-    summary: 'Lightweight Android utility focused on cache hygiene, background process inspection, and battery telemetry.',
-    architecture: 'Implemented Kotlin system service bindings, storage analyzer workers, and low-overhead diagnostic views.',
-    outcome: 'Shipped compact utility app under 12 MB install footprint.',
-    stack: ['Android Studio', 'Kotlin', 'System Services']
+    identifier: 'Nov 28, 2024',
+    svgType: 'book',
+    summary: 'Foundational literary edition archived in November 2024 that evolved into F R E T W O R K: A Kolkata Novella.',
+    architecture: 'Archived November 28, 2024 on Internet Archive prior to 2026 revision and Amazon KDP print release.',
+    outcome: 'Historical milestone manuscript preserved on Internet Archive.',
+    stack: ['Literature', 'Archive', 'Precursor to FRETWORK']
+  },
+
+  // ===== GITHUB REPOSITORIES, SECURITY & AUTOMATION TOOLS (9) =====
+  {
+    id: 'ciphersmith',
+    title: 'CipherSmith & CipherSmithLite',
+    subtitle: 'GitHub · C++ Security Utilities',
+    category: 'tools',
+    year: 2025,
+    identifier: 'github.com/Tanay-Haldar',
+    svgType: 'shield',
+    summary: 'Dual C++ security utilities engineered for deterministic high-entropy password generation and credential hygiene.',
+    architecture: 'Native C++ CLI utilities avoiding bloated runtime dependencies while supporting both full-featured and lightweight terminal workflows.',
+    outcome: 'Featured open-source security repositories under github.com/Tanay-Haldar.',
+    stack: ['C++', 'Cybersecurity', 'CLI', 'Password Gen']
+  },
+  {
+    id: 'tamprox',
+    title: 'TAMPROX',
+    subtitle: 'GitHub · Proxy Browser Extension',
+    category: 'tools',
+    year: 2025,
+    identifier: 'github.com/Tanay-Haldar/TAMPROX',
+    svgType: 'shield',
+    summary: 'Lightweight JavaScript browser extension for rapid proxy profile switching and isolated security testing sessions.',
+    architecture: 'Built with WebExtension proxy APIs, minimal memory overhead, and single-click routing switches for local penetration testing.',
+    outcome: 'Active open-source extension in Tanay-Haldar GitHub catalog.',
+    stack: ['JavaScript', 'Browser Extension', 'Networking', 'Security']
+  },
+  {
+    id: 'keyboard-listener',
+    title: 'Keyboard-Listener',
+    subtitle: 'GitHub · Security & PHP Demo',
+    category: 'tools',
+    year: 2025,
+    identifier: 'github.com/Tanay-Haldar/Keyboard-Listener',
+    svgType: 'shield',
+    summary: 'Educational cybersecurity demonstration analyzing browser/DOM keystroke event capture and PHP server telemetry handling.',
+    architecture: 'JavaScript event listener client paired with lightweight PHP ingestion endpoints to demonstrate defensive DOM hardening.',
+    outcome: 'Published as a security awareness and defensive testing reference.',
+    stack: ['JavaScript', 'PHP', 'Cybersecurity Lab']
+  },
+  {
+    id: 'notenest',
+    title: 'NoteNest',
+    subtitle: 'GitHub · C++ Desktop Notepad',
+    category: 'tools',
+    year: 2025,
+    identifier: 'github.com/Tanay-Haldar/NoteNest',
+    svgType: 'code',
+    summary: 'Distraction-free, fast-launching desktop notepad written in C++ for instantaneous capture of notes and code snippets.',
+    architecture: 'Native C++ desktop text buffer prioritizing minimal cold-start latency and direct local file I/O.',
+    outcome: 'Compact open-source desktop utility on GitHub.',
+    stack: ['C++', 'Desktop Utility', 'Local I/O']
+  },
+  {
+    id: 'wood-nuts-bolts-android',
+    title: 'wood-nuts-bolts-android',
+    subtitle: 'GitHub · Android Game Project',
+    category: 'tools',
+    year: 2025,
+    identifier: 'github.com/Tanay-Haldar/wood-nuts-bolts-android',
+    svgType: 'launcher',
+    summary: 'Android mechanical puzzle prototype exploring 2D hinge constraints, bolt unfastening physics, and plank gravity.',
+    architecture: 'Android game mechanics workspace testing rigid-body torque collisions and progressive board unbolting puzzles.',
+    outcome: 'Open Android game architecture reference under Tanay-Haldar.',
+    stack: ['Android', 'Game Physics', 'Puzzle Mechanics']
+  },
+  {
+    id: 'physics-wallah-win32',
+    title: 'Physics-Wallah-win32-x64',
+    subtitle: 'GitHub · Desktop Electron Wrapper',
+    category: 'tools',
+    year: 2025,
+    identifier: 'github.com/Tanay-Haldar/Physics-Wallah-win32-x64',
+    svgType: 'code',
+    summary: 'Standalone Windows x64 desktop wrapper built with HTML and Electron to run study portals in a dedicated window.',
+    architecture: 'Electron shell isolating browser study sessions from general tabs with persisted session cookies.',
+    outcome: 'Open-source Windows desktop wrapper repository.',
+    stack: ['Electron', 'HTML', 'JavaScript', 'Win32-x64']
   },
   {
     id: 'ai-podcast-clipper',
     title: 'AI Podcast Clipper',
-    subtitle: 'AI Pipeline · Personal Tool',
-    category: 'ai',
+    subtitle: 'Python AI Pipeline · Personal Tool',
+    category: 'tools',
     year: 2026,
+    identifier: 'Gemini Flash + Faster Whisper + FFmpeg',
     svgType: 'waveform',
-    summary: 'Automated short-form clipping pipeline extracting high-retention segments from long-form podcasts.',
-    architecture: 'Combines Faster Whisper word-level timestamps, Gemini Flash semantic scoring, and automated FFmpeg 9:16 reframing.',
-    outcome: 'Cuts manual podcast highlight editing time by over 80%.',
-    stack: ['Python', 'Gemini API', 'Faster Whisper', 'FFmpeg']
+    summary: 'Automated short-form video clipping pipeline extracting high-retention segments from long-form podcasts.',
+    architecture: 'Combines Faster Whisper word-level timestamps, Gemini Flash semantic scoring, and automated FFmpeg 9:16 vertical reframing.',
+    outcome: 'Cuts manual podcast highlight editing turnaround by over 80%.',
+    stack: ['Python', 'Gemini Flash API', 'Faster Whisper', 'FFmpeg']
   },
   {
     id: 'youtube-auto-uploader',
     title: 'YouTube Auto Uploader',
-    subtitle: 'Desktop Automation · Personal Tool',
-    category: 'ai',
+    subtitle: 'Python Automation · Personal Tool',
+    category: 'tools',
     year: 2025,
+    identifier: 'YouTube Data API CLI',
     svgType: 'upload',
-    summary: 'Scheduled publishing CLI and desktop utility automating metadata parsing, thumbnails, and YouTube Data API uploads.',
-    architecture: 'Python OAuth2 token lifecycle manager with resumable chunked uploads and batch metadata validation.',
-    outcome: 'Zero-touch scheduled publishing workflow on Windows & Linux.',
+    summary: 'Scheduled publishing CLI automating metadata parsing, thumbnails, and resumable YouTube Data API uploads.',
+    architecture: 'Python OAuth2 token lifecycle manager with chunked upload retries and batch CSV/JSON metadata scheduling.',
+    outcome: 'Zero-touch scheduled publishing workflow across Windows & Linux.',
     stack: ['Python', 'YouTube Data API', 'CLI Automation']
   },
   {
     id: 'wtf-launcher',
     title: 'WTF Launcher',
-    subtitle: 'Android Launcher · In Development',
-    category: 'apps',
+    subtitle: 'Android SDK · Minimalist Launcher',
+    category: 'tools',
     year: 2026,
+    identifier: 'Android Kotlin Launcher',
     svgType: 'launcher',
-    summary: 'Minimalist Android home launcher designed around deliberate focus, typography-first app access, and reduced screen fatigue.',
-    architecture: 'Native Android intent resolver, gesture navigation listener, and instant fuzzy app-drawer search.',
-    outcome: 'Active daily-driver prototype under iterative testing.',
+    summary: 'Minimalist Android home launcher engineered around typography-first app access and reduced screen fatigue.',
+    architecture: 'Native Android intent resolver, gesture navigation hooks, and instant fuzzy app-drawer search.',
+    outcome: 'Active daily-driver minimalist Android prototype.',
     stack: ['Android SDK', 'Kotlin', 'System UI']
   }
 ];
@@ -604,6 +787,21 @@ function initVelocityTiltSlider() {
    10. LIQUID HEART + PROJECT GRID + 5. SKELETON HANDOFF
    ============================================================ */
 function getProjectIconSvg(type) {
+  if (type === 'gamepad') {
+    return `<svg class="project-thumb-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="6" y1="12" x2="10" y2="12"></line><line x1="8" y1="10" x2="8" y2="14"></line><line x1="15" y1="13" x2="15.01" y2="13"></line><line x1="18" y1="11" x2="18.01" y2="11"></line><rect x="2" y="6" width="20" height="12" rx="4"></rect></svg>`;
+  }
+  if (type === 'book') {
+    return `<svg class="project-thumb-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>`;
+  }
+  if (type === 'research') {
+    return `<svg class="project-thumb-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>`;
+  }
+  if (type === 'shield') {
+    return `<svg class="project-thumb-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>`;
+  }
+  if (type === 'code') {
+    return `<svg class="project-thumb-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>`;
+  }
   if (type === 'waveform') {
     return `<svg class="project-thumb-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line></svg>`;
   }
@@ -683,7 +881,7 @@ function renderProjects(withSkeletonHandoff = false) {
   });
 
   if (counter) {
-    counter.textContent = `Showing ${filtered.length} of ${PROJECTS.length} projects`;
+    counter.textContent = `Showing ${filtered.length} of ${PROJECTS.length} entries`;
   }
 
   if (filtered.length === 0) {
@@ -1004,49 +1202,78 @@ function initRubberBandGallery() {
    ============================================================ */
 function initScrollReveals() {
   const maskEls = Array.from(document.querySelectorAll('.reveal-mask'));
+  const revealElement = (el) => {
+    el.classList.add('is-revealed');
+    el.classList.remove('will-reveal');
+  };
+
   if (!prefersReducedMotion() && 'IntersectionObserver' in window) {
     const obs = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add('is-revealed');
-            entry.target.classList.remove('will-reveal');
+            revealElement(entry.target);
             obs.unobserve(entry.target);
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.01, rootMargin: '120px 0px' }
     );
 
     maskEls.forEach((el, idx) => {
-      // Reveal above-the-fold hero portrait immediately without blocking first paint
-      if (idx === 0) {
-        el.classList.add('is-revealed');
+      const rect = el.getBoundingClientRect();
+      // Reveal above-the-fold or already-scrolled-past elements immediately
+      if (idx === 0 || rect.top <= window.innerHeight + 120) {
+        revealElement(el);
       } else {
         el.classList.add('will-reveal');
         obs.observe(el);
       }
     });
+
+    const sweepVisibleMasks = () => {
+      const limit = window.innerHeight + 120;
+      maskEls.forEach((el) => {
+        if (!el.classList.contains('will-reveal')) return;
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= limit && rect.bottom >= -120) {
+          revealElement(el);
+          obs.unobserve(el);
+        }
+      });
+    };
+    window.addEventListener('scroll', sweepVisibleMasks, { passive: true });
+    window.addEventListener('hashchange', () => window.setTimeout(sweepVisibleMasks, 80));
+  } else {
+    maskEls.forEach(revealElement);
   }
 
-  const fills = document.querySelectorAll('.comp-fill');
+  const fills = Array.from(document.querySelectorAll('.comp-fill'));
+  const applyFill = (el) => {
+    el.style.width = el.getAttribute('data-width') || '0%';
+  };
+
   if ('IntersectionObserver' in window) {
     const barObs = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.style.width = entry.target.getAttribute('data-width') || '0%';
+            applyFill(entry.target);
             barObs.unobserve(entry.target);
           }
         });
       },
-      { threshold: 0.2 }
+      { threshold: 0.05, rootMargin: '80px 0px' }
     );
-    fills.forEach((f) => barObs.observe(f));
-  } else {
     fills.forEach((f) => {
-      f.style.width = f.getAttribute('data-width') || '0%';
+      if (f.getBoundingClientRect().top <= window.innerHeight + 80) {
+        applyFill(f);
+      } else {
+        barObs.observe(f);
+      }
     });
+  } else {
+    fills.forEach(applyFill);
   }
 }
 
@@ -1069,14 +1296,16 @@ function copyEmailWithFeedback(morphEl, textEl, defaultLabel) {
 
 function triggerPortfolioBriefDownload() {
   const summary = [
-    'TANAY HALDAR — PORTFOLIO BRIEF (2026)',
-    'Co-Founder & Finance Lead @ Quantam Core Gaming Studio',
-    'Location: Bongaon, West Bengal, India (743235)',
-    'Email: haldarpolly2003@gmail.com',
-    'GitHub: https://github.com/AciD-sEc',
-    'LinkedIn: https://www.linkedin.com/in/tanayhalda-r/',
+    'TANAY HALDAR — PORTFOLIO, STUDIO & PUBLICATIONS BRIEF (DEC 2026)',
+    'Co-Founder & Finance Lead @ Quantam Core Gaming Studio | Author (Amazon KDP) | Independent Researcher',
+    'Location: Bongaon, North 24 Parganas, West Bengal — 743235, India',
+    'Email: haldarpolly2003@gmail.com | Domain: https://tanay.haldar.org/',
+    'Canonical Portfolio: https://tanay-haldar.github.io/Tanay-Haldar/',
+    'GitHub (22 Repos): https://github.com/Tanay-Haldar',
+    'LinkedIn: https://www.linkedin.com/in/tanay-haldar/',
+    'Quantam Core 90-Day Play Console: 455k impressions | 2.27k acquisitions (+13%) | 30.85% CVR | 108 MAD | 55 7d retention',
     '',
-    'SHIPPED TITLES & SYSTEMS:',
+    'CATALOG (GOOGLE PLAY, KDP BOOKS, INTERNET ARCHIVE & GITHUB):',
     ...PROJECTS.map((p) => `- ${p.title} (${p.year}): ${p.summary} [${p.stack.join(', ')}]`)
   ].join('\n');
 
@@ -1202,11 +1431,12 @@ function initContactSection() {
    ============================================================ */
 const COMMAND_ITEMS = [
   { label: 'About & Engineering Stack', kind: 'Section', href: '#about' },
-  { label: 'Projects & Games', kind: 'Section', href: '#projects' },
-  { label: 'Ventures & Core Team', kind: 'Section', href: '#ventures' },
-  { label: 'Career Timeline', kind: 'Section', href: '#timeline' },
+  { label: 'Google Play Games, Books & GitHub Catalog', kind: 'Section', href: '#projects' },
+  { label: 'Published Books (KDP) & Research (Archive)', kind: 'Section', href: '#publications' },
+  { label: 'Quantam Core Studio & Play Console Metrics', kind: 'Section', href: '#ventures' },
+  { label: 'Career & Publishing Timeline', kind: 'Section', href: '#timeline' },
   { label: 'Contact & Inquiry', kind: 'Section', href: '#contact' },
-  ...PROJECTS.map((p) => ({ label: `Case Study: ${p.title}`, kind: p.subtitle, projectId: p.id }))
+  ...PROJECTS.map((p) => ({ label: p.title, kind: p.subtitle, projectId: p.id }))
 ];
 
 function openCommandPalette() {

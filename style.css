@@ -785,25 +785,18 @@ kbd {
 }
 
 /* Part 2 #5: Directional Mask Wipe */
-.reveal-mask {
+.reveal-mask img {
   clip-path: inset(0 0 0 0);
-  transition: clip-path 620ms var(--ease-out-expo), transform 620ms var(--ease-out-expo);
-}
-
-.reveal-mask.will-reveal {
-  clip-path: inset(0 100% 0 0);
+  transition: clip-path 620ms var(--ease-out-expo), transform 700ms var(--ease-out-expo);
 }
 
 .reveal-mask.will-reveal img {
+  clip-path: inset(0 100% 0 0);
   transform: scale(1.06);
-  transition: transform 700ms var(--ease-out-expo);
-}
-
-.reveal-mask.is-revealed {
-  clip-path: inset(0 0 0 0);
 }
 
 .reveal-mask.is-revealed img {
+  clip-path: inset(0 0 0 0);
   transform: scale(1);
 }
 
@@ -1473,6 +1466,115 @@ kbd {
   min-height: 40px;
 }
 
+/* ===== PUBLICATIONS (AMAZON KDP & INTERNET ARCHIVE) ===== */
+.publications-layout {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+
+.pub-column {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+}
+
+.pub-column-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.pub-column-header h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.pub-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.pub-row {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pub-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.pub-title {
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.pub-desc {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.entity-links-strip {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-hairline);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.entity-links-label {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.entity-links-strip a:hover {
+  color: var(--accent-text);
+}
+
+/* Quantam Core 90-Day Play Console Metrics Row */
+.studio-telemetry-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px 16px;
+  padding: 14px 0;
+  margin: 4px 0;
+  border-top: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.telemetry-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.telemetry-val {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.telemetry-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
 .team-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -2068,6 +2170,7 @@ kbd {
 @media (max-width: 1024px) {
   .hero-split,
   .about-layout,
+  .publications-layout,
   .contact-layout,
   .ventures-grid {
     grid-template-columns: 1fr;
@@ -2094,6 +2197,10 @@ kbd {
   }
 
   .metrics-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .studio-telemetry-row {
     grid-template-columns: repeat(2, 1fr);
   }
 

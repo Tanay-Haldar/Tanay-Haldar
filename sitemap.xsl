@@ -335,14 +335,16 @@
                       <xsl:value-of select="sitemap:loc"/>
                     </a>
                     <span class="url-path">
-                      <xsl:variable name="path" select="substring-after(sitemap:loc,'acid-sec.github.io/Tanay-Haldar')"/>
+                      <xsl:variable name="path" select="substring-after(sitemap:loc,'tanay-haldar.github.io/Tanay-Haldar')"/>
                       <xsl:choose>
                         <xsl:when test="$path = '' or $path = '/'">Homepage · Main Portfolio</xsl:when>
-                        <xsl:when test="contains($path,'#about')">About Section</xsl:when>
-                        <xsl:when test="contains($path,'#projects')">Projects &amp; Games</xsl:when>
-                        <xsl:when test="contains($path,'#experience')">Experience &amp; Timeline</xsl:when>
-                        <xsl:when test="contains($path,'#certifications')">Certifications</xsl:when>
-                        <xsl:when test="contains($path,'#contact')">Contact</xsl:when>
+                        <xsl:when test="contains($path,'#about')">About, Skills &amp; Certifications</xsl:when>
+                        <xsl:when test="contains($path,'#projects')">Games, Apps &amp; Open Source</xsl:when>
+                        <xsl:when test="contains($path,'#publications')">Books (KDP) &amp; Research (Archive)</xsl:when>
+                        <xsl:when test="contains($path,'#ventures')">Quantam Core Studio &amp; Team</xsl:when>
+                        <xsl:when test="contains($path,'#timeline')">Career &amp; Publishing Timeline</xsl:when>
+                        <xsl:when test="contains($path,'#contact')">Contact &amp; Inquiries</xsl:when>
+                        <xsl:when test="contains($path,'llms.txt')">AI Crawler Summary (llms.txt)</xsl:when>
                         <xsl:otherwise><xsl:value-of select="$path"/></xsl:otherwise>
                       </xsl:choose>
                     </span>

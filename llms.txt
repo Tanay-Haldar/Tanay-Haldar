@@ -1,0 +1,63 @@
+# Tanay Haldar
+
+> Official entity reference for Tanay Haldar — Co-Founder & Finance Lead at Quantam Core Gaming Studio, Backend & Android/Unity Developer, Cybersecurity Researcher, and Amazon KDP Author based in Bongaon, West Bengal, India.
+
+## Identity & Quick Facts
+- **Full Name**: Tanay Haldar (`Tanay-Haldar`)
+- **Primary Role**: Co-Founder, Finance Lead & Systems Architect at Quantam Core Gaming Studio (founded September 2025)
+- **Additional Roles**: Backend Developer, Ethical Hacker & Cybersecurity Enthusiast, Amazon KDP Author, Independent Researcher
+- **Location**: Bongaon, North 24 Parganas, West Bengal — 743235, India (`23.0435, 88.8318`)
+- **Education**: B.A. (Logic & Humanities), Dinabandhu Mahavidyalaya (West Bengal State University, enrolled July 2025); Higher Secondary in Computer Science, Saktigarh Vidyapith (H.S.) (2022–2025)
+- **Contact**: haldarpolly2003@gmail.com
+- **Personal Domain**: https://tanay.haldar.org/
+
+## Official Websites & Verified Profiles
+- Main Portfolio & Cybersecurity Hub: https://tanay-haldar.github.io/Tanay-Haldar/
+- Identity & Biographical Profile: https://tanay-haldar.github.io/Who-is-tanay-haldar-/
+- Official Photo & Media Archive: https://tanay-haldar.github.io/Tanay-Haldar-pics-/
+- Quantam Core Studio Website: https://quantamcorestudio.github.io/quantam-core-website/
+- GitHub (22 Repositories): https://github.com/Tanay-Haldar
+- LinkedIn: https://www.linkedin.com/in/tanay-haldar/
+- X (Twitter): https://x.com/Tanay_Haldar_
+- Instagram: https://instagram.com/tanay_haldar__
+- YouTube: https://youtube.com/@Tanay_Haldar0_0
+- Medium: https://tanay-haldar.medium.com/
+
+## Quantam Core Gaming Studio (Google Play Catalog)
+- **Co-Founders & Core Team**: Tanay Haldar (Co-Founder, Finance Lead & Systems Architect), Prodipto Pal (Co-Founder & Lead Game Developer), Shubhrajyoti (Executive Producer & Creative Director)
+- **90-Day Google Play Console Snapshot**: 455K device impressions, 2.27K device acquisitions (+13%), 981 device first opens (+7%), 30.85% store listing conversion rate, 108 monthly active devices, 55 7-day device retention (+6%), 6 production apps + 1 closed testing release.
+- **Carrom King Classic** (`com.quantamcore.carromking`): Production · Updated Dec 6, 2026 · 129 acquisitions, 108 monthly active devices (28d)
+- **Bubble Shooter Classic** (`com.quantamcore.bubbleshooter.classic`): Production · Updated Nov 14, 2026 · 16 acquisitions (+700%), 10 monthly active devices (+67%)
+- **Sweet Kingdom Classic** (`com.quantamcore.sweetkingdomclassic`): Production · Updated Nov 7, 2026 · 9 acquisitions (+29%)
+- **Car Parking Manager** (`com.quantamcore.carparkingmanager`): Production · Updated Aug 11, 2026 · 7 acquisitions, 8 monthly active devices (+60%)
+- **Tap Away Arrows** (`com.quantamcore.tapawayarrows`): Production · Updated Nov 3, 2026 · 3 acquisitions (+200%)
+- **Colour Water 3D Puzzle** (`com.quantamcorestudio.colorwaterclassic`): Production · Updated Nov 20, 2026
+- **Ludo Game Classic** (`ludo.game.classic.quantamcore.com`): Closed Testing · Updated Nov 22, 2026 · 17 acquisitions, 10 monthly active devices
+
+## Published Books (Amazon KDP)
+- **Winterborne: Volume One** by Tanay Haldar — Kindle eBook (Live, KDP Select) · Submitted Dec 14, 2026 · $4.99 USD · ASIN: `B0HW1QPCG3`
+- **F R E T W O R K: A Kolkata Novella** by Tanay Haldar (earlier draft titled *Purbita | At The Past*) — Kindle eBook (Submitted Oct 15, 2026 · $2.99 USD · ASIN: `B0HN4S2ZR4`, KDP Select) & Paperback (Submitted Oct 15, 2026 · $6.99 USD · ASIN: `B0HN612BGL`)
+
+## Research & Archived Manuscripts (Internet Archive)
+- **Smoke Signals: Can a Cigarette Habit Be Read From a Woman's Menstrual Blood?** (Research Manuscript · Archived Aug 21–22, 2026 · Community Texts) — Biomarker targets: `CXCL12`, `CYP1A1`, `FGF2`, `HMOX1`, `HOXA10`, `NRF2`.
+- **Smoke Signals: Can a Cigarette Habit Be Read From a Woman's Menstrual Blood? — A Proposed Cross-Sectional Study Protocol** (Archived Aug 16, 2026).
+- **Indian Youth Hacking, IQ Research** (Archived June 17, 2025).
+- **Purbita | At The Past** (Early edition of *F R E T W O R K: A Kolkata Novella*, archived Nov 28, 2024).
+
+## Open-Source & Software Repositories (github.com/Tanay-Haldar)
+- `Tanay-Haldar` — Cybersecurity Hub & Portfolio (JavaScript)
+- `quantam-core-website` — Official Quantam Core Gaming Studio website (HTML/CSS)
+- `Who-is-tanay-haldar-` — Canonical identity & biographical context site (HTML)
+- `Tanay-Haldar-pics-` — Official photo & media repository (HTML)
+- `wood-nuts-bolts-android` — Android puzzle game project
+- `CipherSmith` & `CipherSmithLite` — C++ password generation & security utilities
+- `TAMPROX` — Proxy-switching browser extension (JavaScript)
+- `Keyboard-Listener` — Keystroke logging & PHP server educational demo (JavaScript)
+- `NoteNest` — Minimalist desktop notepad (C++)
+- `Physics-Wallah-win32-x64` — Desktop wrapper utility (HTML/Electron)
+- Personal automation tools: `AI Podcast Clipper` (Python, Gemini Flash API, Faster Whisper, FFmpeg), `YouTube Auto Uploader` (Python, YouTube Data API), and `WTF Launcher` (Android SDK, Kotlin)
+
+## Certifications
+- **Gemini Certified University Student** — Google (Jan 2026 – Jan 2029)
+- **Tata GenAI Powered Data Analytics Simulation** — Forage (Nov 2025 · ID: `gGPwb49SLHw38ceAP`)
+- **HP LIFE Operations**

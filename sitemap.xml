@@ -6,66 +6,58 @@
   xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
   http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
-  <!-- ✅ HOMEPAGE — Highest Priority -->
   <url>
-    <loc>https://acid-sec.github.io/Tanay-Haldar/</loc>
-    <lastmod>2026-07-19</lastmod>
+    <loc>https://tanay-haldar.github.io/Tanay-Haldar/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
-  <!-- ✅ ABOUT — Tanay Haldar bio, education, location -->
   <url>
-    <loc>https://acid-sec.github.io/Tanay-Haldar/#about</loc>
-    <lastmod>2026-07-19</lastmod>
+    <loc>https://tanay-haldar.github.io/Tanay-Haldar/#about</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- ✅ SKILLS — Unity, Python, AI, Android, Security -->
   <url>
-    <loc>https://acid-sec.github.io/Tanay-Haldar/#skills</loc>
-    <lastmod>2026-07-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- ✅ PROJECTS — Carrom King Classic, AI Podcast Clipper, etc. -->
-  <url>
-    <loc>https://acid-sec.github.io/Tanay-Haldar/#projects</loc>
-    <lastmod>2026-07-19</lastmod>
+    <loc>https://tanay-haldar.github.io/Tanay-Haldar/#projects</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- ✅ EXPERIENCE — Quantum Core co-founder, freelance dev -->
   <url>
-    <loc>https://acid-sec.github.io/Tanay-Haldar/#timeline</loc>
-    <lastmod>2026-07-19</lastmod>
+    <loc>https://tanay-haldar.github.io/Tanay-Haldar/#publications</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://tanay-haldar.github.io/Tanay-Haldar/#ventures</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://tanay-haldar.github.io/Tanay-Haldar/#timeline</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- ✅ CERTIFICATIONS — Google Gemini, Tata Forage, HP LIFE -->
   <url>
-    <loc>https://acid-sec.github.io/Tanay-Haldar/#certifications</loc>
-    <lastmod>2026-07-19</lastmod>
+    <loc>https://tanay-haldar.github.io/Tanay-Haldar/#contact</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
 
-  <!-- ✅ QUANTUM CORE — Company section -->
   <url>
-    <loc>https://acid-sec.github.io/Tanay-Haldar/#companies</loc>
-    <lastmod>2026-07-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- ✅ CONTACT — Email, social links -->
-  <url>
-    <loc>https://acid-sec.github.io/Tanay-Haldar/#contact</loc>
-    <lastmod>2026-07-19</lastmod>
+    <loc>https://tanay-haldar.github.io/Tanay-Haldar/llms.txt</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
